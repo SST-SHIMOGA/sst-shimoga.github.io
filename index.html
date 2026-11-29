@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Shri Shankar Transport — transportation, warehousing and logistics solutions based in Shimoga, Karnataka.">
+<title>Shri Shankar Transport | Warehousing & Transportation</title>
+<style>
+:root{--navy:#06265f;--blue:#0755bd;--orange:#f36b16;--ink:#10264c;--pale:#f3f7ff;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#fff;line-height:1.55}
+a{color:inherit;text-decoration:none}.wrap{width:min(1160px,92%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:#ffffffed;backdrop-filter:blur(12px);box-shadow:0 2px 14px #001b4a12}
+.nav{min-height:88px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{display:flex;align-items:center;gap:12px;min-width:235px}.brand img{width:112px;height:auto;object-fit:contain}.brand-text{font-family:Georgia,serif;font-size:22px;font-weight:bold;line-height:1.05;color:var(--navy)}.brand-text small{display:block;font:italic bold 12px Arial;color:var(--orange);margin-top:7px;letter-spacing:.5px}
+nav{display:flex;gap:25px;align-items:center;font-size:14px;font-weight:700}nav a:hover{color:var(--blue)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 21px;border-radius:28px;background:var(--navy);color:#fff;font-weight:700;border:0;cursor:pointer}.btn.orange{background:var(--orange)}.btn:hover{filter:brightness(1.08)}
+.menu{display:none;background:none;border:0;font-size:26px;color:var(--navy)}
+.hero{position:relative;min-height:500px;display:flex;align-items:center;overflow:hidden;background:linear-gradient(90deg,#f6f9ff 0%,#f6f9ff 36%,#f6f9ffb0 52%,#f6f9ff00 75%),url('assets/transport-hero.jpg') center/cover no-repeat}
+.hero .copy{width:min(1160px,92%);margin:auto;position:relative;padding:60px 0}.eyebrow{font-size:14px;letter-spacing:2px;font-weight:800;color:var(--blue);text-transform:uppercase}
+h1{font-size:clamp(38px,5.3vw,68px);line-height:.99;letter-spacing:-2px;color:var(--navy);max-width:650px;margin:13px 0 20px}h1 span{color:var(--orange)}.hero p{max-width:470px;font-size:18px;margin:0 0 25px}
+.services{position:relative;margin-top:-34px;z-index:2;background:white;border-radius:20px;box-shadow:0 12px 35px #06265f20;display:grid;grid-template-columns:repeat(5,1fr);padding:22px 10px}
+.service{text-align:center;padding:8px 14px;border-right:1px solid #d5dfef}.service:last-child{border:0}.icon{font-size:28px;color:var(--blue);font-weight:bold}.service strong{display:block;color:var(--navy);font-size:15px}.service small{display:block;color:#52617a;font-size:12px}
+.stats{margin:22px 0 45px;background:var(--navy);color:white;border-radius:18px;padding:18px 24px;display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.stat{text-align:center;border-right:1px solid #ffffff55}.stat:last-child{border:0}.stat b{display:block;font-size:28px;color:#fff}.stat span{font-size:13px;color:#e5edff}
+.section{padding:42px 0}.about{display:grid;grid-template-columns:1fr 1.15fr .85fr;gap:28px;align-items:center}.warehouse{width:100%;height:280px;object-fit:cover;border-radius:18px;background:#eaf1fb}
+h2{font-size:32px;line-height:1.1;color:var(--navy);margin:0 0 14px}.rule{width:78px;height:4px;background:var(--orange);margin:0 0 17px}.about p{margin:0 0 20px;color:#41516b}.why{background:var(--pale);padding:24px;border-radius:18px}.why h3{margin:0 0 14px;color:var(--navy);font-size:22px}.why ul{list-style:none;margin:0;padding:0}.why li{margin:9px 0}.why li:before{content:"✓";display:inline-grid;place-items:center;background:var(--orange);color:white;width:21px;height:21px;border-radius:50%;font-weight:bold;margin-right:9px}
+.contact{background:linear-gradient(120deg,#06265f,#0755bd);color:white;border-radius:22px;padding:36px;display:grid;grid-template-columns:1.1fr .9fr;gap:30px}.contact h2{color:white}.contact p{color:#e7efff}.contact-card{background:white;color:var(--ink);padding:22px;border-radius:16px}.contact-card strong{color:var(--navy)}.contact-card a{color:var(--blue);font-weight:700;overflow-wrap:anywhere}.contact-card a:hover{text-decoration:underline}.note{font-size:12px;color:#62708a;margin-top:12px}
+footer{margin-top:48px;background:#041a42;color:#d9e4fa;padding:25px 0;text-align:center;font-size:13px}
+@media(max-width:850px){nav{display:none;position:absolute;top:88px;left:0;right:0;background:white;padding:18px 5%;flex-direction:column;align-items:flex-start;box-shadow:0 8px 18px #001b4a18}.nav.open nav{display:flex}.menu{display:block}.nav>.btn{display:none}.brand img{width:86px}.brand-text{font-size:18px}.hero{min-height:470px;background-position:60% center}.hero:before{content:"";position:absolute;inset:0;background:#ffffffa8}.hero .copy{z-index:1}.services{grid-template-columns:repeat(2,1fr);margin-top:-20px}.service:nth-child(2){border-right:0}.service:nth-child(n+3){border-top:1px solid #d5dfef}.stats{grid-template-columns:repeat(2,1fr)}.stat:nth-child(2){border:0}.about{grid-template-columns:1fr}.warehouse{height:230px}.contact{grid-template-columns:1fr}}
+@media(max-width:480px){.hero{min-height:430px}.hero p{font-size:16px}.services{grid-template-columns:1fr}.service{border-right:0;border-top:1px solid #d5dfef}.service:first-child{border-top:0}.stats{padding:16px 10px}.stat b{font-size:23px}.contact{padding:25px 18px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap nav" id="nav">
+  <a class="brand" href="#home"><img src="assets/shri-shankar-transport-logo.jpg" alt="Shri Shankar Transport logo"><span class="brand-text">Shri Shankar<br>Transport<small>SAFE • SECURE • ON TIME</small></span></a>
+  <button class="menu" aria-label="Open menu" onclick="document.getElementById('nav').classList.toggle('open')">☰</button>
+  <nav>
+   <a href="#home">Home</a><a href="#services">Services</a><a href="#fleet">Our Fleet</a><a href="#about">About Us</a><a href="#why">Why Us</a><a href="#contact">Contact</a>
+  </nav>
+  <a class="btn" href="#contact">Get a Quote →</a>
+ </div>
+</header>
+<main>
+<section class="hero" id="home"><div class="copy">
+ <div class="eyebrow">Safe • Secure • On Time</div>
+ <h1>Moving Your Business <span>Forward...</span></h1>
+ <p>Reliable logistics partner for safe, timely and cost-effective transportation and warehousing solutions.</p>
+ <a class="btn" href="#services">Explore Our Services →</a>
+</div></section>
+<div class="wrap">
+<section class="services" id="services">
+ <div class="service"><div class="icon">🚚</div><strong>Transportation Services</strong><small>Safe and on-time delivery</small></div>
+ <div class="service"><div class="icon">▣</div><strong>Warehousing Solutions</strong><small>Flexible storage solutions</small></div>
+ <div class="service"><div class="icon">▦</div><strong>Goods Distribution</strong><small>Efficient goods movement</small></div>
+ <div class="service"><div class="icon">✓</div><strong>Logistics Management</strong><small>Smarter logistics operations</small></div>
+ <div class="service"><div class="icon">◉</div><strong>Customer Support</strong><small>Here to help</small></div>
+</section>
+<section class="stats" id="fleet">
+ <div class="stat"><b>100,000+</b><span>Deliveries Completed</span></div>
+ <div class="stat"><b>350+</b><span>Fleet Vehicles</span></div>
+ <div class="stat"><b>24/7</b><span>Customer Support</span></div>
+ <div class="stat"><b>Shimoga</b><span>Karnataka, India</span></div>
+</section>
+<section class="section about" id="about">
+ <img class="warehouse" src="assets/transport-hero.jpg" alt="Transport and logistics operations">
+ <div><h2>About Shri Shankar Transport</h2><div class="rule"></div>
+ <p>Shri Shankar Transport is based in Shimoga, Karnataka – 577204, providing transportation and warehousing solutions. We are committed to dependable service, careful handling and timely movement of goods.</p>
+ <a class="btn orange" href="#contact">Know More About Us →</a></div>
+ <aside class="why" id="why"><h3>Why Choose Us?</h3><ul><li>Focus on on-time delivery</li><li>Safe and secure handling</li><li>Reliable service approach</li><li>Experienced operations team</li><li>Customer-focused support</li></ul></aside>
+</section>
+<section class="section" id="contact">
+ <div class="contact">
+  <div><h2>Let’s Move Your Business Forward</h2><p>Contact Shri Shankar Transport for transportation, warehousing and logistics enquiries.</p><p><strong>Location:</strong> Shimoga, Karnataka – 577204, India</p></div>
+  <div class="contact-card"><strong>Contact & Enquiries</strong><p>Phone / WhatsApp: <em>Add your business number</em></p><p><strong>Email:</strong> <a href="mailto:info.shrishankartransport@gmail.com">info.shrishankartransport@gmail.com</a></p><p><strong>Website:</strong> <a href="https://www.shrishankartransport.in" target="_blank" rel="noopener">www.shrishankartransport.in</a></p><p class="note">Phone / WhatsApp contact can be added when you provide the official business number.</p></div>
+ </div>
+</section>
+</div>
+</main>
+<footer>© <span id="year"></span> Shri Shankar Transport · Warehousing | Transportation · Shimoga, Karnataka</footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body></html>
